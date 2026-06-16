@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Rahul",
+        "age": 20,
+        "city": "Bhopal",
+        "course": "B.Tech",
+        "marks": 85
+    },
+    {
+        "name": "Priya",
+        "age": 19,
+        "city": "Indore",
+        "course": "BCA",
+        "marks": 72
+    },
+    {
+        "name": "Aman",
+        "age": 21,
+        "city": "Delhi",
+        "course": "B.Tech",
+        "marks": 55
+    },
+    {
+        "name": "Neha",
+        "age": 20,
+        "city": "Mumbai",
+        "course": "BSc",
+        "marks": 90
+    }
+]
